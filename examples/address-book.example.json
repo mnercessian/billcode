@@ -1,0 +1,20 @@
+{
+  "schema": "skydive.bridge.address-book/v1",
+  "workstreamId": "10000000-0000-4000-8000-000000000001",
+  "endpoints": {
+    "mac": {
+      "kind": "codex",
+      "hostId": "fixture-local",
+      "threadId": "10000000-0000-4000-8000-000000000002",
+      "workspace": "/path/to/local/workspace",
+      "uid": "10000000-0000-4000-8000-000000000003"
+    },
+    "host": {
+      "kind": "codex",
+      "hostId": "fixture-host",
+      "threadId": "10000000-0000-4000-8000-000000000004",
+      "workspace": "/path/to/remote/workspace",
+      "uid": "10000000-0000-4000-8000-000000000005"
+    }
+  }
+}

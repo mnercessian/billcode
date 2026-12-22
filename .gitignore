@@ -1,0 +1,13 @@
+/models
+/.downloads/
+/offline/runtime/
+/offline/workstation/runtime/
+/state/
+/address-book.json
+/bridge/address-book.json
+*.gguf
+*.log
+.env
+.env.*
+__pycache__/
+.DS_Store

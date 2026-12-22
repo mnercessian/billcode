@@ -1,0 +1,16 @@
+{
+  "schema": "billcode.checkpoint/v1",
+  "workstream_id": "10000000-0000-4000-8000-000000000001",
+  "revision": 1,
+  "parent_sha256": null,
+  "recorded_at": "2026-01-01T00:00:00Z",
+  "owner": "Development lead",
+  "workspace": "Isolated sample workspace",
+  "objective": "Verify the first local model turn",
+  "state": "Ready for a smoke test",
+  "decisions": ["Start with the Gemma preset"],
+  "evidence": [],
+  "next_action": "Run one neutral prompt locally",
+  "blockers": [],
+  "approval_boundary": "Local sample only"
+}
